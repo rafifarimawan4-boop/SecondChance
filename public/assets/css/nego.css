@@ -1,0 +1,169 @@
+.stats-card {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 16px;
+    padding: 20px;
+    color: white;
+    margin-bottom: 24px;
+}
+
+.stats-card h3 {
+    font-size: 32px;
+    font-weight: 700;
+    margin: 10px 0 0 0;
+}
+
+.stats-card p {
+    margin: 0;
+    opacity: 0.9;
+    font-size: 14px;
+}
+
+.filter-tabs {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 24px;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 12px;
+}
+
+.filter-tab {
+    padding: 8px 20px;
+    background: transparent;
+    border: none;
+    font-weight: 500;
+    color: #64748b;
+    cursor: pointer;
+    transition: all 0.3s;
+    position: relative;
+}
+
+.filter-tab.active {
+    color: #10b981;
+}
+
+.filter-tab.active::after {
+    content: '';
+    position: absolute;
+    bottom: -14px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: #10b981;
+}
+
+.offer-card {
+    background: white;
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 16px;
+    transition: all 0.3s;
+    border: 1px solid #e2e8f0;
+    position: relative;
+}
+
+.offer-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+}
+
+.offer-card.pending { border-left: 4px solid #f59e0b; }
+.offer-card.accepted { border-left: 4px solid #10b981; opacity: 0.7; }
+.offer-card.declined { border-left: 4px solid #ef4444; opacity: 0.6; }
+.offer-card.countered { border-left: 4px solid #3b82f6; }
+
+.product-badge {
+    display: inline-block;
+    padding: 4px 12px;
+    background: #f1f5f9;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.product-name {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.price-info {
+    background: #f8fafc;
+    border-radius: 12px;
+    padding: 12px;
+    margin: 12px 0;
+}
+
+.original-price {
+    text-decoration: line-through;
+    color: #64748b;
+}
+
+.offer-price {
+    font-size: 20px;
+    font-weight: 700;
+    color: #10b981;
+}
+
+.counter-price {
+    font-size: 16px;
+    font-weight: 600;
+    color: #3b82f6;
+    margin-top: 8px;
+    border-top: 1px dashed #cbd5e1;
+    padding-top: 8px;
+}
+
+.buyer-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.buyer-avatar {
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.message-box {
+    background: #fef9c3;
+    border-radius: 12px;
+    padding: 12px;
+    margin: 12px 0;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 16px;
+}
+
+.btn-accept { background: #10b981; color: white; }
+.btn-decline { background: #ef4444; color: white; }
+.btn-counter { background: #3b82f6; color: white; }
+
+.status-badge {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 60px 20px;
+    background: white;
+    border-radius: 16px;
+}
+
+.pro-tip {
+    background: linear-gradient(135deg, #fef3c7, #fde68a);
+    border-radius: 16px;
+    padding: 16px 20px;
+    margin-top: 24px;
+}
